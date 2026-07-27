@@ -1,0 +1,601 @@
+Date,Category,Amount,Description
+2025-07-25,Food,771.92,Coffee
+2025-07-25,Entertainment,492.86,Concert
+2025-07-26,Bills,4064.25,Water bill
+2025-07-27,Education,6992.27,Tuition fee
+2025-07-27,Shopping,3483.93,Electronics
+2025-07-28,Bills,1079.55,Internet
+2025-07-29,Travel,97.49,Flight ticket
+2025-07-30,Travel,644.13,Metro recharge
+2025-07-30,Shopping,873.56,Gift
+2025-07-30,Food,887.74,Dinner
+2025-07-31,Shopping,841.88,Amazon order
+2025-07-31,Bills,2498.41,Mobile recharge
+2025-08-01,Shopping,1772.5,Clothes
+2025-08-01,Bills,4133.37,Rent
+2025-08-01,Entertainment,1662.74,Netflix subscription
+2025-08-02,Food,1075.14,Dinner
+2025-08-03,Travel,530.73,Uber ride
+2025-08-03,Food,704.76,Dinner
+2025-08-03,Bills,1027.01,Water bill
+2025-08-05,Travel,510.15,Bus fare
+2025-08-06,Education,3479.78,Stationery
+2025-08-06,Food,422.64,Coffee
+2025-08-07,Food,396.1,Groceries
+2025-08-07,Shopping,1457.58,Gift
+2025-08-08,Shopping,2499.38,Electronics
+2025-08-09,Entertainment,1129.31,Movie tickets
+2025-08-10,Bills,4044.29,Internet
+2025-08-10,Other,194.61,Pet supplies
+2025-08-11,Education,5069.9,Stationery
+2025-08-11,Education,6323.3,Stationery
+2025-08-11,Shopping,1934.36,Gift
+2025-08-14,Entertainment,1406.76,Gaming
+2025-08-14,Travel,391.19,Uber ride
+2025-08-14,Shopping,3499.31,Clothes
+2025-08-15,Shopping,2535.36,Electronics
+2025-08-15,Food,257.33,Coffee
+2025-08-16,Education,3771.23,Workshop
+2025-08-16,Bills,2434.11,Water bill
+2025-08-16,Food,469.26,Groceries
+2025-08-17,Food,180.5,Groceries
+2025-08-17,Shopping,1926.62,Amazon order
+2025-08-17,Bills,1433.98,Water bill
+2025-08-18,Travel,696.73,Flight ticket
+2025-08-18,Health,1980.44,Vitamins
+2025-08-19,Shopping,1039.33,Electronics
+2025-08-19,Other,180.77,Miscellaneous
+2025-08-20,Food,1172.88,Swiggy/Zomato Delivery
+2025-08-20,Bills,2365.13,Internet
+2025-08-20,Food,687.76,Groceries
+2025-08-21,Food,1151.46,Swiggy/Zomato Delivery
+2025-08-21,Bills,1415.09,Water bill
+2025-08-21,Travel,424.72,Metro recharge
+2025-08-21,Bills,4084.63,Water bill
+2025-08-21,Other,985.67,Repair
+2025-08-21,Travel,86.82,Bus fare
+2025-08-22,Shopping,1972.64,Electronics
+2025-08-22,Travel,281.54,Metro recharge
+2025-08-22,Travel,206.41,Uber ride
+2025-08-22,Shopping,3221.94,Shoes
+2025-08-22,Entertainment,597.71,Gaming
+2025-08-23,Travel,729.08,Fuel
+2025-08-23,Entertainment,556.36,Concert
+2025-08-23,Bills,2987.14,Internet
+2025-08-24,Travel,475.01,Uber ride
+2025-08-24,Education,2451.24,Tuition fee
+2025-08-25,Other,502.07,Donation
+2025-08-25,Travel,271.07,Uber ride
+2025-08-25,Food,1161.42,Groceries
+2025-08-25,Food,443.18,Lunch at Cafe
+2025-08-25,Food,1099.58,Lunch at Cafe
+2025-08-26,Bills,2297.74,Internet
+2025-08-26,Food,657.12,Lunch at Cafe
+2025-08-26,Health,1334.0,Doctor consultation
+2025-08-26,Health,1366.08,Doctor consultation
+2025-08-28,Bills,1974.13,Electricity Bill
+2025-08-28,Travel,202.74,Uber ride
+2025-08-29,Travel,489.79,Uber ride
+2025-08-30,Bills,4678.74,Mobile recharge
+2025-08-31,Entertainment,603.63,Gaming
+2025-08-31,Food,454.61,Swiggy/Zomato Delivery
+2025-09-01,Other,739.05,Pet supplies
+2025-09-01,Food,1074.41,Coffee
+2025-09-01,Food,454.25,Dinner
+2025-09-02,Food,1006.76,Lunch at Cafe
+2025-09-02,Food,191.72,Coffee
+2025-09-02,Education,2474.84,Workshop
+2025-09-03,Food,159.48,Lunch at Cafe
+2025-09-04,Food,649.44,Lunch at Cafe
+2025-09-04,Travel,133.66,Metro recharge
+2025-09-05,Food,747.3,Groceries
+2025-09-07,Health,1508.91,Dental checkup
+2025-09-08,Bills,1312.79,Rent
+2025-09-09,Food,559.48,Coffee
+2025-09-11,Food,381.79,Lunch at Cafe
+2025-09-12,Entertainment,1105.07,Books
+2025-09-13,Food,933.92,Swiggy/Zomato Delivery
+2025-09-14,Shopping,3123.71,Gift
+2025-09-14,Shopping,1801.41,Gift
+2025-09-14,Food,1097.79,Swiggy/Zomato Delivery
+2025-09-15,Bills,1841.23,Internet
+2025-09-16,Food,420.74,Lunch at Cafe
+2025-09-16,Other,101.9,Donation
+2025-09-16,Shopping,3009.93,Electronics
+2025-09-16,Entertainment,1896.52,Concert
+2025-09-18,Other,279.31,Donation
+2025-09-18,Food,246.63,Coffee
+2025-09-19,Bills,4644.65,Rent
+2025-09-20,Shopping,766.83,Gift
+2025-09-20,Bills,4681.53,Rent
+2025-09-21,Shopping,827.77,Electronics
+2025-09-24,Food,915.89,Lunch at Cafe
+2025-09-24,Travel,351.67,Fuel
+2025-09-25,Health,1863.08,Doctor consultation
+2025-09-26,Other,473.86,Miscellaneous
+2025-09-27,Travel,784.89,Uber ride
+2025-09-28,Entertainment,1832.87,Gaming
+2025-09-28,Food,1104.36,Swiggy/Zomato Delivery
+2025-09-28,Shopping,1810.37,Gift
+2025-09-28,Health,1109.2,Doctor consultation
+2025-09-29,Bills,2117.67,Electricity Bill
+2025-09-29,Travel,434.09,Metro recharge
+2025-09-30,Food,691.81,Dinner
+2025-09-30,Bills,1708.84,Mobile recharge
+2025-10-01,Other,112.09,Donation
+2025-10-01,Entertainment,455.8,Books
+2025-10-02,Food,1047.48,Groceries
+2025-10-03,Food,498.37,Dinner
+2025-10-03,Shopping,2888.54,Shoes
+2025-10-03,Shopping,1455.26,Gift
+2025-10-04,Shopping,1631.36,Amazon order
+2025-10-04,Bills,4753.86,Internet
+2025-10-04,Food,277.81,Swiggy/Zomato Delivery
+2025-10-05,Food,1180.47,Coffee
+2025-10-05,Food,906.19,Groceries
+2025-10-06,Entertainment,1726.22,Concert
+2025-10-06,Other,249.78,Miscellaneous
+2025-10-06,Travel,53.4,Fuel
+2025-10-07,Shopping,1593.63,Amazon order
+2025-10-09,Health,1513.79,Pharmacy
+2025-10-09,Shopping,3474.56,Electronics
+2025-10-10,Other,992.27,Miscellaneous
+2025-10-10,Travel,332.27,Uber ride
+2025-10-10,Food,437.56,Swiggy/Zomato Delivery
+2025-10-13,Other,192.99,Donation
+2025-10-13,Food,691.16,Dinner
+2025-10-13,Entertainment,1850.8,Concert
+2025-10-13,Food,1190.56,Swiggy/Zomato Delivery
+2025-10-15,Food,659.86,Lunch at Cafe
+2025-10-16,Food,700.73,Groceries
+2025-10-18,Education,5958.6,Stationery
+2025-10-18,Entertainment,1179.94,Books
+2025-10-19,Food,556.15,Dinner
+2025-10-19,Food,210.89,Lunch at Cafe
+2025-10-21,Education,4371.5,Textbooks
+2025-10-21,Bills,4306.97,Internet
+2025-10-21,Travel,458.93,Bus fare
+2025-10-21,Shopping,2645.63,Clothes
+2025-10-23,Other,287.81,Miscellaneous
+2025-10-24,Food,830.53,Dinner
+2025-10-24,Food,893.15,Coffee
+2025-10-25,Food,493.35,Lunch at Cafe
+2025-10-25,Other,117.31,Pet supplies
+2025-10-27,Travel,441.6,Flight ticket
+2025-10-28,Food,860.45,Lunch at Cafe
+2025-10-29,Entertainment,1798.95,Netflix subscription
+2025-10-29,Shopping,2471.35,Amazon order
+2025-10-29,Travel,695.86,Metro recharge
+2025-10-30,Bills,3213.85,Electricity Bill
+2025-10-31,Entertainment,691.03,Gaming
+2025-11-01,Travel,476.7,Flight ticket
+2025-11-01,Bills,2601.13,Mobile recharge
+2025-11-02,Health,682.47,Vitamins
+2025-11-02,Shopping,3951.85,Shoes
+2025-11-03,Travel,184.66,Fuel
+2025-11-03,Food,436.45,Lunch at Cafe
+2025-11-03,Health,1319.26,Pharmacy
+2025-11-03,Travel,239.92,Flight ticket
+2025-11-05,Food,607.19,Swiggy/Zomato Delivery
+2025-11-06,Health,846.69,Dental checkup
+2025-11-06,Entertainment,699.7,Books
+2025-11-06,Other,466.01,Repair
+2025-11-07,Shopping,3016.37,Amazon order
+2025-11-07,Shopping,2841.62,Shoes
+2025-11-07,Shopping,3132.5,Electronics
+2025-11-09,Other,243.92,Repair
+2025-11-09,Bills,1581.19,Rent
+2025-11-10,Travel,377.57,Flight ticket
+2025-11-12,Food,703.89,Groceries
+2025-11-12,Travel,156.9,Flight ticket
+2025-11-12,Travel,653.4,Metro recharge
+2025-11-12,Food,1023.25,Swiggy/Zomato Delivery
+2025-11-13,Entertainment,1463.33,Gaming
+2025-11-14,Bills,3374.74,Electricity Bill
+2025-11-14,Education,2732.52,Tuition fee
+2025-11-14,Bills,2943.18,Mobile recharge
+2025-11-15,Bills,2646.01,Internet
+2025-11-16,Food,237.01,Dinner
+2025-11-16,Shopping,1143.97,Clothes
+2025-11-17,Other,414.27,Miscellaneous
+2025-11-17,Food,825.95,Swiggy/Zomato Delivery
+2025-11-18,Food,186.9,Coffee
+2025-11-18,Education,2813.81,Stationery
+2025-11-18,Travel,538.19,Bus fare
+2025-11-19,Health,1551.31,Doctor consultation
+2025-11-19,Food,444.8,Coffee
+2025-11-19,Bills,2501.35,Internet
+2025-11-21,Bills,3141.91,Internet
+2025-11-21,Bills,4758.07,Rent
+2025-11-22,Entertainment,1837.99,Books
+2025-11-23,Other,697.26,Donation
+2025-11-23,Other,830.17,Pet supplies
+2025-11-23,Food,622.43,Dinner
+2025-11-24,Health,1117.47,Gym membership
+2025-11-25,Food,430.26,Dinner
+2025-11-26,Shopping,2193.98,Electronics
+2025-11-28,Shopping,2774.83,Shoes
+2025-11-28,Food,869.16,Dinner
+2025-11-28,Other,951.22,Pet supplies
+2025-11-28,Bills,2198.06,Mobile recharge
+2025-11-30,Bills,1801.61,Internet
+2025-11-30,Entertainment,1237.21,Movie tickets
+2025-11-30,Health,831.56,Pharmacy
+2025-12-01,Travel,409.93,Flight ticket
+2025-12-02,Entertainment,1561.75,Movie tickets
+2025-12-02,Education,5188.81,Textbooks
+2025-12-03,Entertainment,1171.43,Books
+2025-12-03,Entertainment,654.32,Books
+2025-12-03,Food,743.9,Dinner
+2025-12-03,Entertainment,1401.22,Netflix subscription
+2025-12-03,Shopping,753.66,Clothes
+2025-12-04,Shopping,2829.86,Amazon order
+2025-12-04,Shopping,3725.47,Shoes
+2025-12-04,Food,532.73,Dinner
+2025-12-05,Other,307.24,Repair
+2025-12-05,Food,947.01,Lunch at Cafe
+2025-12-06,Entertainment,424.81,Gaming
+2025-12-07,Entertainment,746.72,Netflix subscription
+2025-12-07,Food,980.67,Lunch at Cafe
+2025-12-07,Food,1172.08,Lunch at Cafe
+2025-12-07,Bills,3236.88,Internet
+2025-12-07,Entertainment,332.36,Gaming
+2025-12-07,Food,848.93,Coffee
+2025-12-08,Travel,385.57,Fuel
+2025-12-08,Other,821.27,Repair
+2025-12-08,Other,915.14,Donation
+2025-12-08,Other,325.14,Pet supplies
+2025-12-09,Travel,499.28,Flight ticket
+2025-12-10,Food,644.66,Swiggy/Zomato Delivery
+2025-12-12,Food,274.5,Lunch at Cafe
+2025-12-12,Other,787.21,Repair
+2025-12-12,Food,976.42,Swiggy/Zomato Delivery
+2025-12-12,Entertainment,603.32,Movie tickets
+2025-12-12,Food,1153.94,Groceries
+2025-12-13,Entertainment,654.13,Concert
+2025-12-14,Other,763.08,Repair
+2025-12-16,Travel,122.39,Fuel
+2025-12-17,Other,305.97,Miscellaneous
+2025-12-17,Food,162.48,Lunch at Cafe
+2025-12-18,Other,640.44,Miscellaneous
+2025-12-18,Bills,1758.23,Water bill
+2025-12-19,Education,7270.88,Stationery
+2025-12-19,Shopping,2680.48,Electronics
+2025-12-19,Other,453.47,Repair
+2025-12-20,Travel,706.97,Flight ticket
+2025-12-21,Travel,761.23,Metro recharge
+2025-12-22,Entertainment,400.34,Books
+2025-12-23,Other,746.98,Donation
+2025-12-23,Entertainment,1544.53,Concert
+2025-12-23,Food,464.51,Swiggy/Zomato Delivery
+2025-12-24,Food,1130.24,Dinner
+2025-12-24,Food,1114.13,Groceries
+2025-12-24,Food,1053.99,Lunch at Cafe
+2025-12-24,Travel,129.88,Fuel
+2025-12-24,Bills,3610.29,Electricity Bill
+2025-12-24,Entertainment,1787.47,Gaming
+2025-12-25,Shopping,2320.31,Clothes
+2025-12-25,Travel,339.67,Flight ticket
+2025-12-25,Bills,2443.14,Rent
+2025-12-26,Food,747.41,Lunch at Cafe
+2025-12-28,Food,1037.69,Coffee
+2025-12-29,Food,1171.9,Swiggy/Zomato Delivery
+2025-12-30,Entertainment,441.86,Books
+2025-12-31,Travel,186.37,Bus fare
+2026-01-01,Food,413.46,Coffee
+2026-01-02,Food,316.85,Swiggy/Zomato Delivery
+2026-01-03,Food,152.55,Groceries
+2026-01-03,Other,913.82,Donation
+2026-01-05,Travel,392.46,Flight ticket
+2026-01-05,Shopping,1884.82,Electronics
+2026-01-05,Shopping,2234.8,Amazon order
+2026-01-06,Bills,2492.94,Internet
+2026-01-08,Food,1135.85,Dinner
+2026-01-09,Bills,905.58,Rent
+2026-01-10,Bills,1386.35,Rent
+2026-01-10,Food,462.99,Lunch at Cafe
+2026-01-10,Bills,4363.98,Water bill
+2026-01-11,Travel,716.14,Metro recharge
+2026-01-11,Shopping,2672.61,Gift
+2026-01-12,Food,618.54,Groceries
+2026-01-12,Other,576.67,Miscellaneous
+2026-01-13,Bills,4578.65,Internet
+2026-01-13,Shopping,911.04,Shoes
+2026-01-13,Food,507.55,Dinner
+2026-01-13,Food,791.25,Groceries
+2026-01-14,Entertainment,837.54,Netflix subscription
+2026-01-14,Travel,547.97,Uber ride
+2026-01-17,Other,291.95,Donation
+2026-01-17,Food,667.61,Groceries
+2026-01-18,Bills,2165.45,Water bill
+2026-01-18,Bills,3195.48,Mobile recharge
+2026-01-20,Entertainment,1557.14,Books
+2026-01-20,Travel,345.66,Fuel
+2026-01-20,Other,915.43,Haircut
+2026-01-21,Travel,616.4,Flight ticket
+2026-01-21,Entertainment,1091.03,Netflix subscription
+2026-01-22,Shopping,1672.63,Clothes
+2026-01-23,Travel,726.91,Fuel
+2026-01-23,Bills,3482.18,Water bill
+2026-01-24,Entertainment,1308.04,Netflix subscription
+2026-01-24,Food,719.87,Groceries
+2026-01-25,Shopping,3645.06,Gift
+2026-01-25,Entertainment,751.09,Movie tickets
+2026-01-26,Bills,980.62,Mobile recharge
+2026-01-26,Shopping,3623.02,Clothes
+2026-01-26,Food,626.64,Lunch at Cafe
+2026-01-26,Shopping,1145.78,Electronics
+2026-01-26,Bills,1618.35,Mobile recharge
+2026-01-27,Food,934.62,Coffee
+2026-01-27,Health,751.12,Doctor consultation
+2026-01-29,Food,1044.58,Dinner
+2026-01-31,Shopping,2486.01,Shoes
+2026-01-31,Food,938.33,Groceries
+2026-01-31,Shopping,1027.34,Electronics
+2026-02-03,Travel,382.33,Fuel
+2026-02-03,Entertainment,1610.1,Gaming
+2026-02-03,Travel,734.03,Uber ride
+2026-02-03,Entertainment,950.16,Gaming
+2026-02-04,Bills,2908.86,Rent
+2026-02-05,Food,714.9,Lunch at Cafe
+2026-02-05,Shopping,2291.1,Electronics
+2026-02-06,Travel,287.3,Fuel
+2026-02-07,Bills,3599.12,Water bill
+2026-02-07,Travel,641.04,Uber ride
+2026-02-10,Travel,72.82,Bus fare
+2026-02-11,Health,1950.05,Doctor consultation
+2026-02-11,Food,295.31,Coffee
+2026-02-11,Bills,835.45,Water bill
+2026-02-12,Food,915.12,Groceries
+2026-02-12,Entertainment,940.69,Books
+2026-02-12,Bills,1395.15,Water bill
+2026-02-13,Food,680.77,Coffee
+2026-02-14,Bills,4224.86,Mobile recharge
+2026-02-14,Food,1011.67,Coffee
+2026-02-15,Travel,480.43,Uber ride
+2026-02-16,Bills,4077.67,Rent
+2026-02-16,Shopping,998.1,Electronics
+2026-02-16,Other,887.0,Repair
+2026-02-18,Entertainment,384.98,Netflix subscription
+2026-02-19,Entertainment,1887.97,Netflix subscription
+2026-02-19,Entertainment,1366.34,Gaming
+2026-02-19,Food,430.57,Dinner
+2026-02-20,Food,539.15,Dinner
+2026-02-20,Shopping,1546.36,Electronics
+2026-02-21,Travel,123.34,Metro recharge
+2026-02-22,Entertainment,1284.89,Gaming
+2026-02-23,Food,586.32,Swiggy/Zomato Delivery
+2026-02-23,Food,780.53,Groceries
+2026-02-23,Other,362.3,Haircut
+2026-02-23,Food,583.41,Coffee
+2026-02-24,Bills,4571.4,Mobile recharge
+2026-02-24,Entertainment,1639.56,Movie tickets
+2026-02-25,Other,215.42,Miscellaneous
+2026-02-25,Shopping,694.33,Amazon order
+2026-02-26,Health,1589.11,Doctor consultation
+2026-02-26,Other,644.93,Miscellaneous
+2026-02-27,Bills,1855.77,Water bill
+2026-02-27,Food,400.57,Coffee
+2026-03-01,Bills,3068.25,Electricity Bill
+2026-03-04,Travel,134.94,Flight ticket
+2026-03-04,Shopping,3278.14,Clothes
+2026-03-05,Other,348.18,Donation
+2026-03-05,Food,1019.62,Lunch at Cafe
+2026-03-06,Travel,569.82,Metro recharge
+2026-03-07,Shopping,3659.59,Electronics
+2026-03-07,Travel,485.78,Uber ride
+2026-03-08,Shopping,767.16,Shoes
+2026-03-09,Other,245.32,Miscellaneous
+2026-03-09,Food,284.46,Coffee
+2026-03-09,Bills,4106.64,Water bill
+2026-03-09,Food,851.16,Dinner
+2026-03-10,Education,3167.36,Textbooks
+2026-03-11,Food,968.37,Lunch at Cafe
+2026-03-11,Bills,4209.96,Rent
+2026-03-12,Entertainment,655.58,Books
+2026-03-13,Food,586.28,Dinner
+2026-03-13,Shopping,3020.82,Clothes
+2026-03-14,Bills,4163.65,Internet
+2026-03-14,Food,596.88,Groceries
+2026-03-14,Food,584.92,Groceries
+2026-03-14,Entertainment,1271.76,Books
+2026-03-15,Travel,793.72,Bus fare
+2026-03-15,Food,1007.74,Coffee
+2026-03-15,Shopping,1066.38,Electronics
+2026-03-17,Food,1121.04,Lunch at Cafe
+2026-03-18,Entertainment,1347.39,Concert
+2026-03-20,Bills,3467.06,Rent
+2026-03-20,Other,853.04,Pet supplies
+2026-03-20,Bills,2623.35,Mobile recharge
+2026-03-21,Food,563.81,Coffee
+2026-03-21,Food,1140.32,Groceries
+2026-03-23,Travel,222.89,Bus fare
+2026-03-23,Food,313.73,Swiggy/Zomato Delivery
+2026-03-24,Shopping,1560.96,Gift
+2026-03-24,Other,484.5,Repair
+2026-03-24,Travel,579.45,Fuel
+2026-03-25,Shopping,2411.12,Clothes
+2026-03-27,Other,952.76,Pet supplies
+2026-03-27,Other,774.4,Miscellaneous
+2026-03-28,Other,691.79,Miscellaneous
+2026-03-29,Shopping,852.64,Electronics
+2026-03-31,Entertainment,1095.88,Gaming
+2026-03-31,Travel,621.74,Flight ticket
+2026-04-01,Food,596.05,Coffee
+2026-04-01,Food,241.01,Dinner
+2026-04-03,Food,768.05,Dinner
+2026-04-05,Food,723.63,Groceries
+2026-04-07,Food,964.37,Lunch at Cafe
+2026-04-08,Bills,3656.41,Electricity Bill
+2026-04-08,Travel,581.13,Metro recharge
+2026-04-08,Other,530.92,Donation
+2026-04-09,Food,199.54,Lunch at Cafe
+2026-04-09,Food,496.39,Dinner
+2026-04-10,Bills,3480.9,Electricity Bill
+2026-04-11,Shopping,870.77,Gift
+2026-04-12,Shopping,2007.54,Gift
+2026-04-12,Shopping,2505.17,Gift
+2026-04-13,Other,585.31,Donation
+2026-04-14,Travel,105.71,Fuel
+2026-04-16,Shopping,1800.92,Shoes
+2026-04-16,Food,844.47,Coffee
+2026-04-16,Food,225.36,Groceries
+2026-04-18,Travel,577.29,Fuel
+2026-04-20,Travel,339.68,Flight ticket
+2026-04-21,Entertainment,626.28,Movie tickets
+2026-04-21,Food,1148.82,Swiggy/Zomato Delivery
+2026-04-21,Food,234.8,Lunch at Cafe
+2026-04-23,Other,789.38,Repair
+2026-04-23,Travel,782.99,Uber ride
+2026-04-23,Shopping,1502.39,Gift
+2026-04-24,Travel,541.96,Metro recharge
+2026-04-25,Health,1694.88,Doctor consultation
+2026-04-26,Food,986.17,Groceries
+2026-04-26,Travel,231.0,Flight ticket
+2026-04-26,Travel,474.48,Fuel
+2026-04-26,Food,489.04,Dinner
+2026-04-26,Health,798.52,Vitamins
+2026-04-26,Food,552.13,Lunch at Cafe
+2026-04-27,Travel,258.67,Fuel
+2026-04-27,Shopping,2195.87,Amazon order
+2026-04-28,Entertainment,1044.16,Gaming
+2026-04-28,Other,524.78,Haircut
+2026-04-30,Shopping,3715.09,Amazon order
+2026-05-01,Other,235.08,Donation
+2026-05-02,Entertainment,894.97,Netflix subscription
+2026-05-02,Food,1166.24,Lunch at Cafe
+2026-05-02,Food,948.04,Groceries
+2026-05-02,Bills,4078.72,Mobile recharge
+2026-05-02,Shopping,598.79,Gift
+2026-05-03,Shopping,3247.67,Amazon order
+2026-05-04,Entertainment,587.0,Books
+2026-05-04,Travel,525.3,Flight ticket
+2026-05-06,Shopping,3369.05,Electronics
+2026-05-06,Food,842.05,Groceries
+2026-05-07,Food,1125.0,Lunch at Cafe
+2026-05-07,Bills,4499.36,Internet
+2026-05-07,Food,856.28,Lunch at Cafe
+2026-05-07,Food,356.38,Lunch at Cafe
+2026-05-08,Travel,775.56,Metro recharge
+2026-05-08,Shopping,3763.6,Electronics
+2026-05-09,Travel,468.23,Metro recharge
+2026-05-10,Food,983.32,Lunch at Cafe
+2026-05-10,Shopping,3599.31,Shoes
+2026-05-10,Shopping,2321.06,Clothes
+2026-05-10,Entertainment,1736.16,Books
+2026-05-11,Food,608.82,Dinner
+2026-05-11,Travel,443.25,Flight ticket
+2026-05-11,Shopping,1317.36,Clothes
+2026-05-12,Entertainment,767.12,Books
+2026-05-13,Bills,1125.22,Electricity Bill
+2026-05-13,Shopping,2143.9,Clothes
+2026-05-13,Bills,3142.73,Electricity Bill
+2026-05-14,Other,776.01,Repair
+2026-05-15,Food,709.33,Coffee
+2026-05-15,Entertainment,651.98,Netflix subscription
+2026-05-15,Shopping,3547.22,Electronics
+2026-05-16,Shopping,1154.75,Amazon order
+2026-05-16,Shopping,1455.35,Shoes
+2026-05-16,Bills,4295.2,Rent
+2026-05-16,Other,966.72,Donation
+2026-05-16,Food,649.5,Coffee
+2026-05-17,Other,724.74,Repair
+2026-05-17,Entertainment,975.94,Netflix subscription
+2026-05-17,Shopping,1133.91,Gift
+2026-05-18,Food,1130.77,Dinner
+2026-05-19,Travel,510.31,Metro recharge
+2026-05-19,Travel,355.82,Bus fare
+2026-05-21,Health,752.31,Gym membership
+2026-05-21,Other,986.27,Repair
+2026-05-21,Shopping,561.41,Electronics
+2026-05-22,Other,505.09,Haircut
+2026-05-23,Food,832.28,Coffee
+2026-05-24,Other,244.06,Repair
+2026-05-26,Travel,397.17,Fuel
+2026-05-26,Food,671.86,Lunch at Cafe
+2026-05-27,Shopping,3244.65,Electronics
+2026-05-27,Entertainment,992.38,Books
+2026-05-28,Education,6276.8,Online course
+2026-05-28,Health,1582.6,Vitamins
+2026-05-29,Entertainment,1441.29,Books
+2026-05-29,Travel,795.17,Flight ticket
+2026-05-29,Travel,241.5,Fuel
+2026-05-30,Travel,106.83,Bus fare
+2026-06-01,Food,361.45,Lunch at Cafe
+2026-06-01,Entertainment,1350.45,Netflix subscription
+2026-06-01,Health,1531.97,Vitamins
+2026-06-02,Food,637.91,Dinner
+2026-06-02,Entertainment,1197.02,Movie tickets
+2026-06-02,Education,790.55,Textbooks
+2026-06-03,Shopping,2188.21,Electronics
+2026-06-03,Food,1134.76,Dinner
+2026-06-05,Bills,934.96,Internet
+2026-06-07,Food,854.4,Swiggy/Zomato Delivery
+2026-06-08,Food,991.05,Dinner
+2026-06-08,Food,788.67,Groceries
+2026-06-09,Travel,203.38,Metro recharge
+2026-06-10,Food,892.49,Groceries
+2026-06-12,Shopping,1388.71,Electronics
+2026-06-12,Travel,664.06,Fuel
+2026-06-12,Bills,3825.56,Rent
+2026-06-13,Food,1046.03,Dinner
+2026-06-14,Travel,578.29,Fuel
+2026-06-14,Travel,692.71,Fuel
+2026-06-16,Bills,1834.89,Mobile recharge
+2026-06-16,Entertainment,382.25,Gaming
+2026-06-16,Food,978.42,Swiggy/Zomato Delivery
+2026-06-17,Food,276.35,Swiggy/Zomato Delivery
+2026-06-18,Bills,4776.26,Internet
+2026-06-18,Food,885.32,Groceries
+2026-06-20,Other,638.63,Donation
+2026-06-20,Bills,4012.39,Electricity Bill
+2026-06-21,Food,995.08,Swiggy/Zomato Delivery
+2026-06-21,Shopping,3143.32,Electronics
+2026-06-21,Health,2178.84,Doctor consultation
+2026-06-21,Health,1874.76,Vitamins
+2026-06-21,Travel,522.27,Metro recharge
+2026-06-22,Entertainment,1850.99,Concert
+2026-06-25,Travel,722.01,Metro recharge
+2026-06-26,Food,468.07,Swiggy/Zomato Delivery
+2026-06-27,Travel,195.2,Fuel
+2026-06-27,Bills,3994.63,Water bill
+2026-06-28,Travel,439.2,Uber ride
+2026-06-28,Food,830.67,Dinner
+2026-06-28,Health,2313.38,Dental checkup
+2026-06-29,Education,3267.83,Stationery
+2026-06-30,Bills,4577.14,Mobile recharge
+2026-07-02,Shopping,1648.61,Gift
+2026-07-02,Other,952.64,Donation
+2026-07-02,Food,546.3,Dinner
+2026-07-03,Travel,362.54,Flight ticket
+2026-07-04,Food,1107.04,Coffee
+2026-07-04,Entertainment,1857.89,Books
+2026-07-05,Health,590.82,Vitamins
+2026-07-06,Food,451.49,Coffee
+2026-07-06,Travel,597.74,Metro recharge
+2026-07-06,Shopping,2743.7,Shoes
+2026-07-07,Food,560.78,Swiggy/Zomato Delivery
+2026-07-07,Food,544.6,Swiggy/Zomato Delivery
+2026-07-09,Travel,665.7,Flight ticket
+2026-07-10,Food,1188.97,Swiggy/Zomato Delivery
+2026-07-10,Travel,478.75,Uber ride
+2026-07-11,Other,979.52,Donation
+2026-07-12,Entertainment,814.78,Movie tickets
+2026-07-12,Food,1060.64,Lunch at Cafe
+2026-07-13,Shopping,2493.47,Shoes
+2026-07-13,Shopping,2840.12,Electronics
+2026-07-13,Food,658.83,Dinner
+2026-07-14,Other,747.65,Repair
+2026-07-14,Food,294.53,Coffee
+2026-07-15,Other,743.02,Miscellaneous
+2026-07-17,Food,928.54,Swiggy/Zomato Delivery
+2026-07-17,Other,272.74,Repair
+2026-07-18,Food,359.71,Dinner
+2026-07-18,Health,682.82,Vitamins
+2026-07-18,Food,210.19,Dinner
+2026-07-19,Food,989.73,Swiggy/Zomato Delivery
+2026-07-20,Education,2032.35,Workshop
+2026-07-22,Food,1189.63,Swiggy/Zomato Delivery
+2026-07-23,Travel,537.53,Bus fare
+2026-07-23,Entertainment,1705.14,Books
+2026-07-23,Other,281.29,Pet supplies
